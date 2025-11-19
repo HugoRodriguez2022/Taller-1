@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 2 - Categoría de Empleado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Problema 2</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="problema1.html">Problema 1</a></li>
+                <li><a href="problema2.html">Problema 2</a></li>
+                <li><a href="problema3.html">Problema 3</a></li>
+                <li><a href="problema4.html">Problema 4</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 600px;">
+        <div class="problem-card">
+            <h2>Problema 2: Categoría de Empleado</h2>
+            <p class="description">
+                Determina la categoría de un empleado según la cantidad de dígitos pares en su código de 3 cifras:
+            </p>
+            <ul class="rules-list">
+                <li><strong>3 dígitos pares:</strong> Director General</li>
+                <li><strong>2 dígitos pares:</strong> Directivo</li>
+                <li><strong>1 dígito par:</strong> Staff</li>
+                <li><strong>0 dígitos pares:</strong> Seguridad</li>
+            </ul>
+            
+            <div class="input-group">
+                <label for="codigo">Código de Empleado (3 cifras):</label>
+                <input type="text" id="codigo" maxlength="3" placeholder="Ej: 246">
+                <small style="color: #6b7280;">Ingresa un número de 3 dígitos (000 a 999)</small>
+            </div>
+
+            <button class="btn" onclick="determinarCategoria()">Determinar Categoría</button>
+
+            <!-- El ID del resultado debe coincidir con el usado en script.js (resultado) -->
+            <div id="resultado" class="result" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

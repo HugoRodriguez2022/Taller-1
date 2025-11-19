@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 1 - Entrada al Parque</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Problema 1</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="problema1.html">Problema 1</a></li>
+                <li><a href="problema2.html">Problema 2</a></li>
+                <li><a href="problema3.html">Problema 3</a></li>
+                <li><a href="problema4.html">Problema 4</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 600px;">
+        <div class="problem-card">
+            <h2>Problema 1: Entrada al Parque de Diversión</h2>
+            <p class="description">
+                Ingresa tu edad para calcular el costo de entrada según las siguientes reglas:
+            </p>
+            <ul class="rules-list">
+                <li><strong>Más de 1 año y menos de 4 años:</strong> Entrada GRATIS</li>
+                <li><strong>Entre 4 y 8 años:</strong> $2</li>
+                <li><strong>Entre 9 y 16 años:</strong> $5</li>
+                <li><strong>Entre 17 y 35 años:</strong> $7</li>
+                <li><strong>Más de 35 años:</strong> $10</li>
+            </ul>
+            
+            <div class="input-group">
+                <label for="edad">Edad (años):</label>
+                <input type="number" id="edad" min="0" placeholder="Ej: 25">
+            </div>
+
+            <button class="btn" onclick="calcularEntrada()">Calcular Costo</button>
+
+            <!-- El ID del resultado debe coincidir con el usado en script.js (resultado) -->
+            <div id="resultado" class="result" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

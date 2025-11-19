@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Problema 4 - Estado del Clima</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Problema 4</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="problema1.html">Problema 1</a></li>
+                <li><a href="problema2.html">Problema 2</a></li>
+                <li><a href="problema3.html">Problema 3</a></li>
+                <li><a href="problema4.html">Problema 4</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container" style="max-width: 600px;">
+        <div class="problem-card">
+            <h2>Problema 4: Estado del Clima</h2>
+            <p class="description">
+                Determina el estado del clima basándose en la temperatura y humedad relativa:
+            </p>
+            <ul class="rules-list">
+                <li><strong>Menos de 10°C:</strong> Clima frío</li>
+                <li><strong>10°C - 25°C con humedad &lt; 60%:</strong> Clima templado y seco</li>
+                <li><strong>10°C - 25°C con humedad $\ge$ 60%:</strong> Clima templado y húmedo</li>
+                <li><strong>26°C - 35°C:</strong> Clima cálido</li>
+                <li><strong>Más de 35°C:</strong> Clima caluroso extremo</li>
+            </ul>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                <div class="input-group">
+                    <label for="temperatura">Temperatura (°C):</label>
+                    <input type="number" id="temperatura" step="0.1" placeholder="Ej: 25.5">
+                    <small style="color: #6b7280;">Grados Celsius</small>
+                </div>
+
+                <div class="input-group">
+                    <label for="humedad">Humedad Relativa (%):</label>
+                    <input type="number" id="humedad" min="0" max="100" step="0.1" placeholder="Ej: 70">
+                    <small style="color: #6b7280;">Valor entre 0 y 100</small>
+                </div>
+            </div>
+
+            <button class="btn" onclick="determinarClima()">Determinar Clima</button>
+
+            <!-- El ID del resultado debe coincidir con el usado en script.js (resultado) -->
+            <div id="resultado" class="result" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
